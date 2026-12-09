@@ -1,45 +1,5 @@
 [
   {
-    "date": "2026-10-26",
-    "sectors": {
-      "기타": {
-        "count": 55,
-        "top_gainer": "루닛",
-        "avg_change_pct": 10.53,
-        "leader": "",
-        "streak_days": 31
-      },
-      "로봇/AI": {
-        "count": 9,
-        "top_gainer": "빅웨이브로보틱스",
-        "avg_change_pct": 10.4,
-        "leader": "빅웨이브로보틱스",
-        "streak_days": 6
-      },
-      "IT/게임/엔터": {
-        "count": 1,
-        "top_gainer": "JYP Ent.",
-        "avg_change_pct": 14.11,
-        "leader": "JYP Ent.",
-        "streak_days": 1
-      },
-      "바이오/제약": {
-        "count": 5,
-        "top_gainer": "레몬헬스케어",
-        "avg_change_pct": 7.17,
-        "leader": "엠에스바이오",
-        "streak_days": 2
-      },
-      "우주/항공": {
-        "count": 1,
-        "top_gainer": "AP위성",
-        "avg_change_pct": 5.78,
-        "leader": "AP위성",
-        "streak_days": 1
-      }
-    }
-  },
-  {
     "date": "2026-10-27",
     "sectors": {
       "기타": {
@@ -1958,6 +1918,88 @@
         "top_gainer": "사피엔반도체",
         "avg_change_pct": 7.41,
         "leader": "사피엔반도체",
+        "streak_days": 1
+      }
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "sectors": {
+      "기타": {
+        "count": 90,
+        "top_gainer": "자이언트스텝",
+        "avg_change_pct": 8.7,
+        "leader": "",
+        "streak_days": 31
+      },
+      "로봇/AI": {
+        "count": 10,
+        "top_gainer": "에이엘로봇",
+        "avg_change_pct": 9.39,
+        "leader": "에이엘로봇",
+        "streak_days": 5
+      },
+      "건설/기계": {
+        "count": 2,
+        "top_gainer": "이삭엔지니어링",
+        "avg_change_pct": 7.7,
+        "leader": "한선엔지니어링",
+        "streak_days": 1
+      },
+      "바이오/제약": {
+        "count": 7,
+        "top_gainer": "한미사이언스",
+        "avg_change_pct": 6.59,
+        "leader": "삼성바이오로직스",
+        "streak_days": 3
+      },
+      "IT/게임/엔터": {
+        "count": 3,
+        "top_gainer": "소프트캠프",
+        "avg_change_pct": 7.72,
+        "leader": "소프트캠프",
+        "streak_days": 1
+      },
+      "자동차/부품": {
+        "count": 1,
+        "top_gainer": "현대모비스",
+        "avg_change_pct": 9.57,
+        "leader": "현대모비스",
+        "streak_days": 1
+      },
+      "우주/항공": {
+        "count": 2,
+        "top_gainer": "AP위성",
+        "avg_change_pct": 8.45,
+        "leader": "AP위성",
+        "streak_days": 1
+      },
+      "철강/화학": {
+        "count": 1,
+        "top_gainer": "LG화학",
+        "avg_change_pct": 3.43,
+        "leader": "LG화학",
+        "streak_days": 1
+      },
+      "에너지/원전": {
+        "count": 1,
+        "top_gainer": "한국쉘석유",
+        "avg_change_pct": 3.33,
+        "leader": "한국쉘석유",
+        "streak_days": 1
+      },
+      "금융": {
+        "count": 1,
+        "top_gainer": "JB금융지주",
+        "avg_change_pct": 3.32,
+        "leader": "JB금융지주",
+        "streak_days": 1
+      },
+      "조선/방산": {
+        "count": 1,
+        "top_gainer": "HD현대",
+        "avg_change_pct": 3.03,
+        "leader": "HD현대",
         "streak_days": 1
       }
     }
