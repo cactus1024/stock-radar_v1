@@ -1,59 +1,5 @@
 [
   {
-    "date": "2026-10-28",
-    "sectors": {
-      "기타": {
-        "count": 114,
-        "top_gainer": "지니언스",
-        "avg_change_pct": 11.81,
-        "leader": "",
-        "streak_days": 31
-      },
-      "로봇/AI": {
-        "count": 6,
-        "top_gainer": "피앤에스로보틱스",
-        "avg_change_pct": 15.29,
-        "leader": "로보티즈",
-        "streak_days": 1
-      },
-      "반도체": {
-        "count": 11,
-        "top_gainer": "서울반도체",
-        "avg_change_pct": 12.19,
-        "leader": "SK하이닉스",
-        "streak_days": 2
-      },
-      "IT/게임/엔터": {
-        "count": 1,
-        "top_gainer": "에스피소프트",
-        "avg_change_pct": 29.93,
-        "leader": "에스피소프트",
-        "streak_days": 1
-      },
-      "조선/방산": {
-        "count": 1,
-        "top_gainer": "HD현대마린엔진",
-        "avg_change_pct": 14.21,
-        "leader": "HD현대마린엔진",
-        "streak_days": 1
-      },
-      "바이오/제약": {
-        "count": 2,
-        "top_gainer": "삼익제약",
-        "avg_change_pct": 9.33,
-        "leader": "삼익제약",
-        "streak_days": 1
-      },
-      "금융": {
-        "count": 1,
-        "top_gainer": "미래에셋증권",
-        "avg_change_pct": 8.21,
-        "leader": "미래에셋증권",
-        "streak_days": 1
-      }
-    }
-  },
-  {
     "date": "2026-10-29",
     "sectors": {
       "기타": {
@@ -2028,6 +1974,60 @@
         "top_gainer": "삼보모터스",
         "avg_change_pct": 3.07,
         "leader": "삼보모터스",
+        "streak_days": 1
+      }
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "sectors": {
+      "기타": {
+        "count": 77,
+        "top_gainer": "네오사피엔스",
+        "avg_change_pct": 8.5,
+        "leader": "",
+        "streak_days": 31
+      },
+      "바이오/제약": {
+        "count": 7,
+        "top_gainer": "오리엔트바이오",
+        "avg_change_pct": 11.28,
+        "leader": "아리바이오랩",
+        "streak_days": 5
+      },
+      "로봇/AI": {
+        "count": 6,
+        "top_gainer": "폴라리스AI",
+        "avg_change_pct": 9.42,
+        "leader": "레인보우로보틱스",
+        "streak_days": 7
+      },
+      "철강/화학": {
+        "count": 1,
+        "top_gainer": "진양화학",
+        "avg_change_pct": 14.03,
+        "leader": "진양화학",
+        "streak_days": 1
+      },
+      "우주/항공": {
+        "count": 1,
+        "top_gainer": "하나에어로",
+        "avg_change_pct": 9.26,
+        "leader": "하나에어로",
+        "streak_days": 1
+      },
+      "건설/기계": {
+        "count": 1,
+        "top_gainer": "화천기계",
+        "avg_change_pct": 4.5,
+        "leader": "화천기계",
+        "streak_days": 1
+      },
+      "조선/방산": {
+        "count": 1,
+        "top_gainer": "HD현대마린솔루션",
+        "avg_change_pct": 3.84,
+        "leader": "HD현대마린솔루션",
         "streak_days": 1
       }
     }
