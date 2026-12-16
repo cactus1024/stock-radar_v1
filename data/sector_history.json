@@ -1,66 +1,5 @@
 [
   {
-    "date": "2026-10-29",
-    "sectors": {
-      "기타": {
-        "count": 59,
-        "top_gainer": "티앤이코리아",
-        "avg_change_pct": 6.99,
-        "leader": "",
-        "streak_days": 31
-      },
-      "바이오/제약": {
-        "count": 9,
-        "top_gainer": "서울바이오시스",
-        "avg_change_pct": 11.96,
-        "leader": "로킷헬스케어",
-        "streak_days": 1
-      },
-      "건설/기계": {
-        "count": 2,
-        "top_gainer": "상지건설",
-        "avg_change_pct": 19.19,
-        "leader": "동신건설",
-        "streak_days": 1
-      },
-      "반도체": {
-        "count": 1,
-        "top_gainer": "서울반도체",
-        "avg_change_pct": 29.93,
-        "leader": "서울반도체",
-        "streak_days": 1
-      },
-      "철강/화학": {
-        "count": 2,
-        "top_gainer": "진양화학",
-        "avg_change_pct": 10.84,
-        "leader": "진양화학",
-        "streak_days": 1
-      },
-      "금융": {
-        "count": 9,
-        "top_gainer": "메리츠금융지주",
-        "avg_change_pct": 4.36,
-        "leader": "하나금융지주",
-        "streak_days": 1
-      },
-      "IT/게임/엔터": {
-        "count": 1,
-        "top_gainer": "에스피소프트",
-        "avg_change_pct": 4.75,
-        "leader": "에스피소프트",
-        "streak_days": 1
-      },
-      "우주/항공": {
-        "count": 1,
-        "top_gainer": "쎄트렉아이",
-        "avg_change_pct": 3.29,
-        "leader": "쎄트렉아이",
-        "streak_days": 1
-      }
-    }
-  },
-  {
     "date": "2026-10-30",
     "sectors": {
       "기타": {
@@ -2028,6 +1967,74 @@
         "top_gainer": "HD현대마린솔루션",
         "avg_change_pct": 3.84,
         "leader": "HD현대마린솔루션",
+        "streak_days": 1
+      }
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "sectors": {
+      "기타": {
+        "count": 100,
+        "top_gainer": "코츠테크놀로지",
+        "avg_change_pct": 8.01,
+        "leader": "",
+        "streak_days": 31
+      },
+      "바이오/제약": {
+        "count": 4,
+        "top_gainer": "루멘스바이오스",
+        "avg_change_pct": 14.1,
+        "leader": "GC메디아이",
+        "streak_days": 6
+      },
+      "반도체": {
+        "count": 5,
+        "top_gainer": "텔레칩스",
+        "avg_change_pct": 8.37,
+        "leader": "한미반도체",
+        "streak_days": 1
+      },
+      "로봇/AI": {
+        "count": 2,
+        "top_gainer": "에이전트AI",
+        "avg_change_pct": 9.44,
+        "leader": "빅웨이브로보틱스",
+        "streak_days": 1
+      },
+      "우주/항공": {
+        "count": 1,
+        "top_gainer": "제주항공",
+        "avg_change_pct": 8.77,
+        "leader": "제주항공",
+        "streak_days": 1
+      },
+      "철강/화학": {
+        "count": 2,
+        "top_gainer": "롯데케미칼",
+        "avg_change_pct": 6.0,
+        "leader": "LG화학",
+        "streak_days": 1
+      },
+      "에너지/원전": {
+        "count": 5,
+        "top_gainer": "롯데에너지머티리얼즈",
+        "avg_change_pct": 3.52,
+        "leader": "LG에너지솔루션",
+        "streak_days": 1
+      },
+      "금융": {
+        "count": 2,
+        "top_gainer": "한화손해보험",
+        "avg_change_pct": 3.83,
+        "leader": "롯데지주",
+        "streak_days": 1
+      },
+      "건설/기계": {
+        "count": 1,
+        "top_gainer": "HJ중공업",
+        "avg_change_pct": 3.18,
+        "leader": "HJ중공업",
         "streak_days": 1
       }
     }
