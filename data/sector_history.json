@@ -1,94 +1,5 @@
 [
   {
-    "date": "2026-11-03",
-    "sectors": {
-      "기타": {
-        "count": 97,
-        "top_gainer": "워트",
-        "avg_change_pct": 10.23,
-        "leader": "",
-        "streak_days": 31
-      },
-      "바이오/제약": {
-        "count": 5,
-        "top_gainer": "HLB바이오스텝",
-        "avg_change_pct": 14.49,
-        "leader": "HLB바이오스텝",
-        "streak_days": 3
-      },
-      "로봇/AI": {
-        "count": 3,
-        "top_gainer": "피앤에스로보틱스",
-        "avg_change_pct": 18.75,
-        "leader": "라온로보틱스",
-        "streak_days": 1
-      },
-      "철강/화학": {
-        "count": 1,
-        "top_gainer": "한국철강",
-        "avg_change_pct": 23.78,
-        "leader": "한국철강",
-        "streak_days": 1
-      },
-      "조선/방산": {
-        "count": 6,
-        "top_gainer": "HD현대마린엔진",
-        "avg_change_pct": 8.83,
-        "leader": "한화에어로스페이스",
-        "streak_days": 1
-      },
-      "건설/기계": {
-        "count": 9,
-        "top_gainer": "효성중공업",
-        "avg_change_pct": 8.26,
-        "leader": "효성중공업",
-        "streak_days": 1
-      },
-      "에너지/원전": {
-        "count": 3,
-        "top_gainer": "강원에너지",
-        "avg_change_pct": 10.6,
-        "leader": "HD현대에너지솔루션",
-        "streak_days": 1
-      },
-      "2차전지": {
-        "count": 1,
-        "top_gainer": "에코프로에이치엔",
-        "avg_change_pct": 10.59,
-        "leader": "에코프로에이치엔",
-        "streak_days": 1
-      },
-      "IT/게임/엔터": {
-        "count": 1,
-        "top_gainer": "엠게임",
-        "avg_change_pct": 9.38,
-        "leader": "엠게임",
-        "streak_days": 1
-      },
-      "반도체": {
-        "count": 1,
-        "top_gainer": "한울반도체",
-        "avg_change_pct": 8.66,
-        "leader": "한울반도체",
-        "streak_days": 1
-      },
-      "우주/항공": {
-        "count": 3,
-        "top_gainer": "대한항공",
-        "avg_change_pct": 7.68,
-        "leader": "대한항공",
-        "streak_days": 1
-      },
-      "금융": {
-        "count": 1,
-        "top_gainer": "세아베스틸지주",
-        "avg_change_pct": 6.69,
-        "leader": "세아베스틸지주",
-        "streak_days": 1
-      }
-    }
-  },
-  {
     "date": "2026-11-04",
     "sectors": {
       "기타": {
@@ -2035,6 +1946,81 @@
         "top_gainer": "LIG아큐버",
         "avg_change_pct": 6.76,
         "leader": "HD현대일렉트릭",
+        "streak_days": 1
+      }
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "sectors": {
+      "기타": {
+        "count": 90,
+        "top_gainer": "다비오",
+        "avg_change_pct": 11.62,
+        "leader": "",
+        "streak_days": 31
+      },
+      "바이오/제약": {
+        "count": 15,
+        "top_gainer": "티디에스팜",
+        "avg_change_pct": 8.94,
+        "leader": "에이비엘바이오",
+        "streak_days": 8
+      },
+      "로봇/AI": {
+        "count": 2,
+        "top_gainer": "에이엘로봇",
+        "avg_change_pct": 10.23,
+        "leader": "에이엘로봇",
+        "streak_days": 1
+      },
+      "반도체": {
+        "count": 1,
+        "top_gainer": "한울반도체",
+        "avg_change_pct": 12.49,
+        "leader": "한울반도체",
+        "streak_days": 1
+      },
+      "IT/게임/엔터": {
+        "count": 4,
+        "top_gainer": "코어라인소프트",
+        "avg_change_pct": 7.57,
+        "leader": "에스피소프트",
+        "streak_days": 1
+      },
+      "건설/기계": {
+        "count": 5,
+        "top_gainer": "HD현대중공업",
+        "avg_change_pct": 5.29,
+        "leader": "HD현대중공업",
+        "streak_days": 1
+      },
+      "자동차/부품": {
+        "count": 2,
+        "top_gainer": "현대모비스",
+        "avg_change_pct": 5.0,
+        "leader": "현대모비스",
+        "streak_days": 1
+      },
+      "조선/방산": {
+        "count": 2,
+        "top_gainer": "한화오션",
+        "avg_change_pct": 5.5,
+        "leader": "한화오션",
+        "streak_days": 1
+      },
+      "에너지/원전": {
+        "count": 2,
+        "top_gainer": "두산에너빌리티",
+        "avg_change_pct": 4.63,
+        "leader": "두산에너빌리티",
+        "streak_days": 1
+      },
+      "금융": {
+        "count": 1,
+        "top_gainer": "키움증권",
+        "avg_change_pct": 3.44,
+        "leader": "키움증권",
         "streak_days": 1
       }
     }
