@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "time": "00:01",
+  "date": "2027-01-01",
+  "time": "00:14",
   "session": "장중",
   "timezone": "KST",
   "top30": [
@@ -176,7 +176,7 @@
         "61.8%": 4568,
         "고점": 6000
       },
-      "theme_streak": 14,
+      "theme_streak": 15,
       "theme_leader": "삼성바이오로직스",
       "swing_high": 6000,
       "swing_low": 2250,
@@ -615,7 +615,7 @@
         "61.8%": 35753,
         "고점": 40700
       },
-      "theme_streak": 1,
+      "theme_streak": 2,
       "theme_leader": "에코프로머티",
       "swing_high": 40700,
       "swing_low": 27750,
@@ -673,7 +673,7 @@
         "61.8%": 7882,
         "고점": 8550
       },
-      "theme_streak": 14,
+      "theme_streak": 15,
       "theme_leader": "삼성바이오로직스",
       "swing_high": 8550,
       "swing_low": 6800,
@@ -873,7 +873,7 @@
         "61.8%": 2547,
         "고점": 2885
       },
-      "theme_streak": 1,
+      "theme_streak": 2,
       "theme_leader": "하이브",
       "swing_high": 2885,
       "swing_low": 1999,
@@ -1120,13 +1120,13 @@
       "entry_price": 86000.0,
       "pnl_pct": 105.23,
       "entry_date": "2026-07-01",
-      "holding_days": 184
+      "holding_days": 185
     }
   ],
   "scoreboard": {
-    "prev_date": "2026-12-29",
-    "avg": 5.88,
-    "up": 20,
+    "prev_date": "2026-12-31",
+    "avg": 21.27,
+    "up": 30,
     "n": 30,
     "verdict": "연속성 장 — 주도주 눌림 공략 유효"
   },
@@ -1165,35 +1165,35 @@
       "top_gainer": "바이오톡스텍",
       "avg_change_pct": 11.4,
       "leader": "삼성바이오로직스",
-      "streak_days": 14
+      "streak_days": 15
     },
     "2차전지": {
       "count": 3,
       "top_gainer": "에코프로머티",
       "avg_change_pct": 12.37,
       "leader": "에코프로머티",
-      "streak_days": 1
+      "streak_days": 2
     },
     "IT/게임/엔터": {
       "count": 4,
       "top_gainer": "코어라인소프트",
       "avg_change_pct": 9.54,
       "leader": "하이브",
-      "streak_days": 1
+      "streak_days": 2
     },
     "로봇/AI": {
       "count": 4,
       "top_gainer": "딥노이드",
       "avg_change_pct": 11.06,
       "leader": "빅웨이브로보틱스",
-      "streak_days": 1
+      "streak_days": 2
     },
     "철강/화학": {
       "count": 3,
       "top_gainer": "코스모화학",
       "avg_change_pct": 6.73,
       "leader": "포스코인터내셔널",
-      "streak_days": 1
+      "streak_days": 2
     },
     "건설/기계": {
       "count": 2,
