@@ -1,73 +1,5 @@
 [
   {
-    "date": "2026-11-14",
-    "sectors": {
-      "기타": {
-        "count": 103,
-        "top_gainer": "디와이에이",
-        "avg_change_pct": 11.03,
-        "leader": "",
-        "streak_days": 31
-      },
-      "반도체": {
-        "count": 8,
-        "top_gainer": "가온칩스",
-        "avg_change_pct": 12.01,
-        "leader": "피에스케이홀딩스",
-        "streak_days": 1
-      },
-      "건설/기계": {
-        "count": 6,
-        "top_gainer": "금호건설",
-        "avg_change_pct": 9.42,
-        "leader": "금호건설",
-        "streak_days": 2
-      },
-      "로봇/AI": {
-        "count": 2,
-        "top_gainer": "제닉스로보틱스",
-        "avg_change_pct": 14.19,
-        "leader": "레인보우로보틱스",
-        "streak_days": 1
-      },
-      "철강/화학": {
-        "count": 1,
-        "top_gainer": "진양화학",
-        "avg_change_pct": 18.42,
-        "leader": "진양화학",
-        "streak_days": 1
-      },
-      "바이오/제약": {
-        "count": 4,
-        "top_gainer": "아리바이오랩",
-        "avg_change_pct": 11.52,
-        "leader": "현대바이오",
-        "streak_days": 11
-      },
-      "IT/게임/엔터": {
-        "count": 1,
-        "top_gainer": "액토즈소프트",
-        "avg_change_pct": 9.15,
-        "leader": "액토즈소프트",
-        "streak_days": 1
-      },
-      "금융": {
-        "count": 6,
-        "top_gainer": "키움증권",
-        "avg_change_pct": 4.92,
-        "leader": "KB금융",
-        "streak_days": 1
-      },
-      "에너지/원전": {
-        "count": 2,
-        "top_gainer": "SNT에너지",
-        "avg_change_pct": 5.47,
-        "leader": "LS에코에너지",
-        "streak_days": 1
-      }
-    }
-  },
-  {
     "date": "2026-11-17",
     "sectors": {
       "기타": {
@@ -1980,6 +1912,67 @@
         "avg_change_pct": 6.73,
         "leader": "포스코인터내셔널",
         "streak_days": 2
+      },
+      "건설/기계": {
+        "count": 2,
+        "top_gainer": "금호건설",
+        "avg_change_pct": 5.58,
+        "leader": "금호건설",
+        "streak_days": 1
+      }
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "sectors": {
+      "에너지/원전": {
+        "count": 2,
+        "top_gainer": "강원에너지",
+        "avg_change_pct": 17.09,
+        "leader": "강원에너지",
+        "streak_days": 1
+      },
+      "기타": {
+        "count": 104,
+        "top_gainer": "바이넥스",
+        "avg_change_pct": 12.16,
+        "leader": "",
+        "streak_days": 31
+      },
+      "바이오/제약": {
+        "count": 12,
+        "top_gainer": "바이오톡스텍",
+        "avg_change_pct": 11.4,
+        "leader": "삼성바이오로직스",
+        "streak_days": 16
+      },
+      "2차전지": {
+        "count": 3,
+        "top_gainer": "에코프로머티",
+        "avg_change_pct": 12.37,
+        "leader": "에코프로머티",
+        "streak_days": 3
+      },
+      "IT/게임/엔터": {
+        "count": 4,
+        "top_gainer": "코어라인소프트",
+        "avg_change_pct": 9.54,
+        "leader": "하이브",
+        "streak_days": 3
+      },
+      "로봇/AI": {
+        "count": 4,
+        "top_gainer": "딥노이드",
+        "avg_change_pct": 11.06,
+        "leader": "빅웨이브로보틱스",
+        "streak_days": 3
+      },
+      "철강/화학": {
+        "count": 3,
+        "top_gainer": "코스모화학",
+        "avg_change_pct": 6.73,
+        "leader": "포스코인터내셔널",
+        "streak_days": 3
       },
       "건설/기계": {
         "count": 2,
